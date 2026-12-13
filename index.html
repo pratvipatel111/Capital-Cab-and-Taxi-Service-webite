@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Capital Cab and Taxi Service | Gandhinagar</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">CAPITAL CAB <span>AND TAXI SERVICE</span></div>
+  <nav>
+    <a href="#home" data-i18n="home">Home</a>
+    <a href="#about" data-i18n="about">About</a>
+    <a href="services.html" data-i18n="services">Services</a>
+    <a href="#fleet" data-i18n="fleet">Our Fleet</a>
+    <a href="#contact" data-i18n="contact">Contact</a>
+  </nav>
+  <select id="language" aria-label="Choose language">
+    <option value="en">English</option>
+    <option value="hi">हिन्दी</option>
+    <option value="gu">ગુજરાતી</option>
+  </select>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <p data-i18n="welcome">WELCOME TO CAPITAL CAB</p>
+    <h1 data-i18n="heroTitle">Professional Transport Solutions</h1>
+    <p data-i18n="heroText">Reliable transport for government departments, companies and individual customers.</p>
+    <a class="btn" href="#contact" data-i18n="enquire">Enquire Now</a>
+    <a class="btn whatsapp" href="https://wa.me/919724545545">WhatsApp Us</a>
+  </div>
+</section>
+
+<section id="about" class="section">
+  <h2 data-i18n="aboutTitle">About Capital Cab</h2>
+  <p data-i18n="aboutText">Capital Cab and Taxi Service is based in Gandhinagar, Gujarat. We provide transport services for government departments, corporate clients and individual customers. Contact us to discuss your transport requirements.</p>
+</section>
+
+<section id="services" class="section dark">
+  <h2 data-i18n="servicesTitle">Our Services</h2>
+  <div class="cards">
+    <article class="card"><h3 data-i18n="government">Government Transport</h3><p data-i18n="governmentText">Transport services for government departments and official travel requirements.</p></article>
+    <article class="card"><h3 data-i18n="corporate">Corporate Transport</h3><p data-i18n="corporateText">Vehicle arrangements for companies and business travel.</p></article>
+    <article class="card"><h3 data-i18n="taxi">Taxi Service</h3><p data-i18n="taxiText">Car travel for personal and local journeys.</p></article>
+    <article class="card"><h3 data-i18n="airport">Airport Pickup and Drop</h3><p data-i18n="airportText">Airport transfers, subject to vehicle availability.</p></article>
+    <article class="card"><h3 data-i18n="monthly">Monthly Contracts</h3><p data-i18n="monthlyText">Ask us about monthly vehicle arrangements.</p></article>
+  </div>
+  <a href="services.html" class="btn" data-i18n="moreServices">View Services</a>
+</section>
+
+<section id="fleet" class="section">
+  <h2 data-i18n="fleetTitle">Our Fleet</h2>
+  <p data-i18n="fleetText">Our fleet includes approximately 20–22 vehicles, including Toyota Innova and other cars. Vehicle availability depends on your requirements and schedule.</p>
+  <div class="cards">
+    <article class="card"><h3>Toyota Innova</h3><p data-i18n="innovaText">Available for selected travel requirements.</p></article>
+    <article class="card"><h3 data-i18n="otherCars">Other Cars</h3><p data-i18n="carsText">Other car options may be available on request.</p></article>
+  </div>
+</section>
+
+<section id="contact" class="section dark">
+  <h2 data-i18n="contactTitle">Contact Us</h2>
+  <p><strong data-i18n="phone">Phone / WhatsApp:</strong> +91 97245 45545</p>
+  <p><strong>Email:</strong> capitaltravels1@gmail.com</p>
+  <p><strong data-i18n="location">Location:</strong> Gandhinagar, Gujarat, India</p>
+  <p data-i18n="availability">Please contact us to confirm service area and vehicle availability.</p>
+  <a class="btn" href="tel:+919724545545" data-i18n="call">Call Now</a>
+  <a class="btn whatsapp" href="https://wa.me/919724545545">WhatsApp</a>
+  <h3 data-i18n="enquiryTitle">Send an Enquiry</h3>
+  <form id="enquiryForm">
+    <input id="customerName" type="text" placeholder="Your Name" required>
+    <input id="customerPhone" type="tel" placeholder="Your Phone Number" required>
+    <textarea id="customerMessage" placeholder="Tell us your transport requirement" required></textarea>
+    <button class="btn" type="submit" data-i18n="sendEnquiry">Send Enquiry on WhatsApp</button>
+  </form>
+</section>
+
+<footer>© 2026 Capital Cab and Taxi Service. All Rights Reserved.</footer>
+<script src="script.js"></script>
+</body>
+</html>
